@@ -1,8 +1,8 @@
-package mapper;
+package com.product_catalog.day2.mapper;
 
-import dto.ProductRequestDto;
-import dto.ProductResponseDto;
-import entity.Product;
+import com.product_catalog.day2.dto.ProductRequestDto;
+import com.product_catalog.day2.dto.ProductResponseDto;
+import com.product_catalog.day2.entity.Product;
 import org.springframework.stereotype.Component;
 
 @Component

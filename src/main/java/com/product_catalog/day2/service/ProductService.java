@@ -1,15 +1,17 @@
-package service;
+package com.product_catalog.day2.service;
 
-import dto.ProductRequestDto;
-import dto.ProductResponseDto;
-import entity.Category;
-import entity.Product;
+import com.product_catalog.day2.dto.ProductRequestDto;
+import com.product_catalog.day2.dto.ProductResponseDto;
+import com.product_catalog.day2.dto.ProductSummaryProjection;
+import com.product_catalog.day2.entity.Category;
+import com.product_catalog.day2.entity.Product;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
-import mapper.ProductMapper;
+import com.product_catalog.day2.mapper.ProductMapper;
+import org.jspecify.annotations.Nullable;
 import org.springframework.stereotype.Service;
-import repository.CategoryRepository;
-import repository.ProductRepository;
+import com.product_catalog.day2.repository.CategoryRepository;
+import com.product_catalog.day2.repository.ProductRepository;
 
 import java.math.BigDecimal;
 import java.util.List;
@@ -97,5 +99,10 @@ public class ProductService {
 
         }
 
+        @Transactional
+        public List<ProductSummaryProjection> getAllProductsSummary() {
 
+            return productRepository.findAllProjectedBy();
+
+        }
 }

@@ -1,4 +1,4 @@
-package entity;
+package com.product_catalog.day2.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;

@@ -1,4 +1,4 @@
-package dto;
+package com.product_catalog.day2.dto;
 
 import java.math.BigDecimal;
 

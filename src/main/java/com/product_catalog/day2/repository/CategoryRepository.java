@@ -1,6 +1,6 @@
-package repository;
+package com.product_catalog.day2.repository;
 
-import entity.Category;
+import com.product_catalog.day2.entity.Category;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

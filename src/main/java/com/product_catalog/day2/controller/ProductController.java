@@ -1,13 +1,15 @@
-package controller;
+package com.product_catalog.day2.controller;
 
-import dto.ProductRequestDto;
-import dto.ProductResponseDto;
+import com.product_catalog.day2.dto.ProductRequestDto;
+import com.product_catalog.day2.dto.ProductResponseDto;
+import com.product_catalog.day2.dto.ProductSummaryProjection;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
+import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import service.ProductService;
+import com.product_catalog.day2.service.ProductService;
 
 import java.math.BigDecimal;
 import java.util.List;
@@ -55,6 +57,13 @@ public class ProductController {
         }
 
         return ResponseEntity.ok(productService.getAllProducts());
+
+    }
+
+    @GetMapping("/summary")
+    public ResponseEntity<List<ProductSummaryProjection>> getProductSummary(){
+
+        return ResponseEntity.ok(productService.getAllProductsSummary());
 
     }
 

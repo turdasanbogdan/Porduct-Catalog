@@ -1,13 +1,14 @@
-package controller;
+package com.product_catalog.day2.controller;
 
-import entity.Category;
+import com.product_catalog.day2.entity.Category;
 import jakarta.validation.constraints.NotBlank;
 import lombok.RequiredArgsConstructor;
 import org.apache.coyote.Response;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import repository.CategoryRepository;
+import com.product_catalog.day2.repository.CategoryRepository;
+
 
 import java.util.List;
 
